@@ -1,5 +1,5 @@
 Two things I learned: 
--What the other previously empty pins were for on the H-Bridge
+- What the other previously empty pins were for on the H-Bridge
 -
 
 Two questions I have:
@@ -9,6 +9,3 @@ Two questions I have:
 Two things I'd like to learn more about: 
 - How to use if statements to make the wheels move a certain way because of a conditional
 - 
-
-
-![](https://drive.google.com/file/d/1IJ3J7pOTcdrxdY0NaIxu9MryGGIjEL3Kpw/view)
