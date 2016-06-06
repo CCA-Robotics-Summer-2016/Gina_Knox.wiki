@@ -1,4 +1,11 @@
-# Light seeking robot & Motion detector
+# Light seeking robot 
+
+
+# Motion Detector Test
+
+Setting up the motion detector was simple. Once the serial monitor was opened the read out worked, but once in awhile printed "Out of range; reading invalid". This was usually when my hand was touching the sensor, but also sometimes when it seemed still in range. 
+
+I found the text tutorial clear and straightforward, although for more complex set ups, I usually work best with video.
 
 After setting up my board with the two photocells, neither of them worked! 
 
