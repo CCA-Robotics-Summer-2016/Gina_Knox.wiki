@@ -18,13 +18,14 @@
 
 8. Success! 
 
+[Video of Test](https://www.youtube.com/watch?v=WsPDMh1Nn70)
+
+
 # Motion Detector Test
 
 Setting up the motion detector was simple. Once the serial monitor was opened the read out worked, but once in awhile printed "Out of range; reading invalid". This was usually when my hand was touching the sensor, but also sometimes when it seemed still in range. 
 
 I found the text tutorial clear and straightforward, although for more complex set ups, I usually work best with video.
-
-[Video Test](https://www.youtube.com/watch?v=WsPDMh1Nn70)
 
 # Readings
 
@@ -49,8 +50,8 @@ Two things that confused me
 
 ## Arduino Functions
 Two things that interested me
-* Functions to me are the most useful thing about coding for arduino since you can write them all at the bottom and recall them anywhere, I've only ever started a function with "void" - and although this article didn't go over it, I'd be curious to hear about the different return types.
-* 
+* Functions to me are the most useful thing about coding for arduino since you can write them all at the bottom and recall them anywhere.
+* I've only ever started a function with "void" - and although this article didn't go over it, I'd be curious to hear about the different return types.
 
 Two things that confused me
 * What is a 'datatype'?
@@ -59,7 +60,7 @@ Two things that confused me
 ## FSR Overview
 Two things that interested me
 * The possibilities that these sensors have to create variable change
-*
+* I created giant soft buttons once with tin foil and cloth mesh between the, and I'm curious as to how are FSR's different from that, how could I create my own FSR's at a larger scale?
 
 Two things that confused me
 * Is pressure measured in lbs/sq. in.?
@@ -77,7 +78,7 @@ Two things that confused me
 ## Temperature Sensor Overview
 Two things that interested me
 * The temperature range indicates it can measure up to 302 degrees Fahrenheit, theoretically that's possible, but if the sensor was exposed to such high heat, wouldn't it melt and cease to function?
-* 
+* Their simplicity 
 
 Two things that confused me
 * what is "solid-state technique"?
