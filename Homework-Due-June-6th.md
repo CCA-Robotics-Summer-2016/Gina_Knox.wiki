@@ -24,6 +24,7 @@ Setting up the motion detector was simple. Once the serial monitor was opened th
 
 I found the text tutorial clear and straightforward, although for more complex set ups, I usually work best with video.
 
+[Video Test](https://www.youtube.com/watch?v=WsPDMh1Nn70)
 
 # Readings
 
