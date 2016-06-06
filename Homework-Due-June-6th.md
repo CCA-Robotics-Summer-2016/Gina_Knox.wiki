@@ -1,15 +1,26 @@
 # Light seeking robot 
 
+1. The first time I set up my board with the 2 photocells and uploaded the new code, nothing really happened. The wheels still turned but were not responding to the difference in light. 
+
+2. I checked the wiring and found I wasn't connecting the pins the right way through the resistor, so I fixed the wiring issue. 
+
+3. Now the wheels were responding well to the light sensors, but were not very sensitive, it required that I completely covered one photocell in order for it to register and changed directions. 
+
+4. After toying around with it a bit, I noticed that my power and ground jumpers on the breadboard were not in any way connected to the arduino board. The only thing connecting the breadboard and arduino were all the pins from the H-Bridge and the analogue pins from the photocells. 
+
+5. I attached the power and ground cables, had the battery pack powering the arduino, and the 9V powering the breadboard and tried again, this time the wheels span quite quickly and didn't seem to respond to the photocells at all. Everything seemed overpowered, and the H-Bridge was getting warm. 
+
+6. I tried disconnecting the 9v and only using the battery pack, but then everything was underpowered. 
+
+7. After helping another student with wiring, I found out we had the same problem and after we fixed his, I found out how to fix mine. The power cable was connected to the (+) strip on the breadboard when it should have been connected to the H-Bridge. 
+
+8. Success! 
 
 # Motion Detector Test
 
 Setting up the motion detector was simple. Once the serial monitor was opened the read out worked, but once in awhile printed "Out of range; reading invalid". This was usually when my hand was touching the sensor, but also sometimes when it seemed still in range. 
 
 I found the text tutorial clear and straightforward, although for more complex set ups, I usually work best with video.
-
-After setting up my board with the two photocells, neither of them worked! 
-
-
 
 
 # Readings
