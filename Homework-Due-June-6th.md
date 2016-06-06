@@ -1,3 +1,10 @@
+# Light seeking robot & Motion detector
+
+After setting up my board with the two photocells, neither of them worked! 
+
+
+
+
 # Readings
 
 ## Stepper motor overview
