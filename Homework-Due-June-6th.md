@@ -39,7 +39,8 @@ Two things that confused me
 
 ## Tilt Sensor Overview
 Two things that interested me
-*
+* Their possible application on objects that move within multiple axes.
+* Their cheap cost!
 
 Two things that confused me
 * "a conductive free mass inside, such as a blob of mercury" - if mercury is a metal, why isn't it conductive? 
@@ -79,7 +80,7 @@ Two things that interested
 *
 
 Two things that confused me
-* 
+* I didn't quite get how it actually works just being two wires welded together. 
 
 ## IR Sensor Overview
 Two things that interested me
