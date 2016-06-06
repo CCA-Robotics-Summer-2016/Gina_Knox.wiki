@@ -1,3 +1,5 @@
+
+
 # Light seeking robot 
 
 1. The first time I set up my board with the 2 photocells and uploaded the new code, nothing really happened. The wheels still turned but were not responding to the difference in light. 
