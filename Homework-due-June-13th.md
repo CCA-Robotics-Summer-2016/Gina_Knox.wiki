@@ -17,6 +17,8 @@ After that I tried doing some research but didn't really understand it, so I pos
 
 3. Couldn't understand the problem thoroughly
 
+4. When do you use if else? Is there a way to nest if statements?
+
 
 ### Code:
 
