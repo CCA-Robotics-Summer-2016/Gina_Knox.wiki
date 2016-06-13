@@ -13,4 +13,4 @@ After that I tried doing some research but didn't really understand it, so I pos
 
 2. Got an "forbids comparison between a pointer and integer" error.
 
-2a. Couldn't understand the problem thoroughly
+3. Couldn't understand the problem thoroughly
