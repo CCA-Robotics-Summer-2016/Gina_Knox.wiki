@@ -181,3 +181,17 @@ Hypothesis - I need a boolean, but how to add that I wasn't sure
 }`
 
 Instead of starting my function with a "void" I start it with a "bool" 
+
+
+After that I got a new error in the bracket it said "expected primary-expression before ')' token" 
+So now I hypothesize that I need an argument?
+
+`
+  bool testUltraSensor() {
+    if (distance <= 200 || distance >= 50) { 
+    // testing that the sensor in a 50-200 cm range of an obstruction
+      Serial.print("I'm 50 cm or more away from something!!!");
+    } else () {
+      Serial.print("I'm not in range!");
+    }
+  }`
