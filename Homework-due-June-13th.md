@@ -172,4 +172,12 @@ void loop() {
 invalid operands of types 'void' and 'bool' to binary 'operator=='
 
 
+### Troubleshooting
 
+Hypothesis - I need a boolean, but how to add that I wasn't sure
+
+1. After asking the arduino online forum somebody told me I could use 
+`bool functionName (){
+}`
+
+Instead of starting my function with a "void" I start it with a "bool" 
