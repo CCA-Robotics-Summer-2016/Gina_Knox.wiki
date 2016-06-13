@@ -18,7 +18,7 @@ After that I tried doing some research but didn't really understand it, so I pos
 3. Couldn't understand the problem thoroughly
 
 
-Code:
+### Code:
 
 // Control pins for the right half of the H-bridge
 const int enable2 = 9; // PWM pin for speed control
