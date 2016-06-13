@@ -177,7 +177,7 @@ invalid operands of types 'void' and 'bool' to binary 'operator=='
 Hypothesis - I need a boolean, but how to add that I wasn't sure
 
 1. After asking the arduino online forum somebody told me I could use 
-`bool functionName (){
+'bool functionName (){
 }`
 
 Instead of starting my function with a "void" I start it with a "bool" 
@@ -186,7 +186,6 @@ Instead of starting my function with a "void" I start it with a "bool"
 After that I got a new error in the bracket it said "expected primary-expression before ')' token" 
 So now I hypothesize that I need an argument?
 
-`
   bool testUltraSensor() {
     if (distance <= 200 || distance >= 50) { 
     // testing that the sensor in a 50-200 cm range of an obstruction
@@ -194,4 +193,4 @@ So now I hypothesize that I need an argument?
     } else () {
       Serial.print("I'm not in range!");
     }
-  }`
+  }
