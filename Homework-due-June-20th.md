@@ -4,4 +4,4 @@ I was having some problem turning left - but the only power going to the whole s
 
 It gave me so much peace of mind to organize my setup!
  
-![My setup](http://imgur.com/l2pcyx5) 
+![](http://i.imgur.com/l2pcyx5.jpg?1) 
