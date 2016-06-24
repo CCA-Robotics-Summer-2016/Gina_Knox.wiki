@@ -17,4 +17,6 @@ When trying to get the LED to turn on the first thing I did was go to the oddWir
 ### Phase 2
 
 I found a tutorial on [Adafruit](https://learn.adafruit.com/using-an-infrared-library/hardware-needed) going through this receiver and read the following line:  
-> It de-modulates the received IR signal and gives you a nice clean square wave of off and on pulses at the voltage level of your power supply. This means it is ideal for feeding its output directly into the digital input pin of our Arduino.
+> It de-modulates the received IR signal and gives you a nice clean square wave of off and on pulses at the voltage level of your power supply. This means it is ideal for feeding[Here](http://forum.arduino.cc/index.php?topic=409003.0) its output directly into the digital input pin of our Arduino.
+
+Most of the examples and tutorials I found included using a TV remote - probably because this is a popular use for the IR receiver, but because I wasn't planning on using one - and because I didn't know where else to look I posted a question on the Arduino forum [here](http://forum.arduino.cc/index.php?topic=409003.0)
