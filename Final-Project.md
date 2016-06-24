@@ -1,6 +1,7 @@
 For my final project I will be creating a robot that follows me using 3 IR receivers on my robot and I will be wearing 3 IR LED's as the signal. If all goes well I will also have my robot draw a path when following me. 
 
 Plan of attack:
+
 1. Get the LED to turn on!
 
 2. Successfully get the receiver to output the amount of light it's receiving (Note for later: I believe this will require using the analog pins)
