@@ -14,5 +14,5 @@ Plan of attack:
 
 When trying to get the LED to turn on the first thing I did was go to the oddWires website for documentation ([here](http://www.oddwires.com/ir-receiver-module-38-khz-tsop4838-infrared-led-940nm-5mm-tsal7400/)). I found they had a link to git hub with a library for the IR receiver so I went [here](https://github.com/z3t0/Arduino-IRremote) and downloaded it. I think played around with the examples. 
 
-I found a tutorial on Adafruit going through this receiver and read the following line:  
+I found a tutorial on [Adafruit](https://learn.adafruit.com/using-an-infrared-library/hardware-needed) going through this receiver and read the following line:  
 > It de-modulates the received IR signal and gives you a nice clean square wave of off and on pulses at the voltage level of your power supply. This means it is ideal for feeding its output directly into the digital input pin of our Arduino.
