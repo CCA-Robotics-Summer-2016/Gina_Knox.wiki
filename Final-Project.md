@@ -6,10 +6,12 @@ Plan of attack:
 
 2. Successfully get the receiver to output the amount of light it's receiving (Note for later: I believe this will require using the analog pins)
 
-3. Write simple if statements that tell the wheels to move in the direction of most light (I will need 3 receivers, one facing forward, one facing left, and one facing right)
+3. Write simple if statements that tells the wheels to move in the direction of most light (I will need 3 receivers, one facing forward, one facing left, and one facing right)
 
 4. Include delays so it's not overwhelmed with readings
 
 ### Phase 1
 
-When trying to get the LED to turn on the first thing I did was go to the oddWires website for documentation ([Here](http://www.oddwires.com/ir-receiver-module-38-khz-tsop4838-infrared-led-940nm-5mm-tsal7400/)). I found they had a link to a git hub library for the IR receiver so I went [here](https://github.com/z3t0/Arduino-IRremote) and downloaded it.
+When trying to get the LED to turn on the first thing I did was go to the oddWires website for documentation ([here](http://www.oddwires.com/ir-receiver-module-38-khz-tsop4838-infrared-led-940nm-5mm-tsal7400/)). I found they had a link to git hub with a library for the IR receiver so I went [here](https://github.com/z3t0/Arduino-IRremote) and downloaded it. I think played around with the examples. 
+
+I found a tutorial on Adafruit going through this receiver and read the following line: > It de-modulates the received IR signal and gives you a nice clean square wave of off and on pulses at the voltage level of your power supply. This means it is ideal for feeding its output directly into the digital input pin of our Arduino.> 
