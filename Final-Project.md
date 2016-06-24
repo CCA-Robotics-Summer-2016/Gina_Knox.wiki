@@ -2,8 +2,11 @@ For my final project I will be creating a robot that follows me using 3 IR recei
 
 Plan of attack:
 1. Get the LED to turn on!
+
 2. Successfully get the receiver to output the amount of light it's receiving (Note for later: I believe this will require using the analog pins)
-3. Write simple if statements that tell the wheels to move in the direction of most light (I will need 3 receivers, one facing forward, one facing left, and one facing right) 
+
+3. Write simple if statements that tell the wheels to move in the direction of most light (I will need 3 receivers, one facing forward, one facing left, and one facing right)
+
 4. Include delays so it's not overwhelmed with readings
 
 ### Phase 1
