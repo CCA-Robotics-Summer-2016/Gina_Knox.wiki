@@ -18,6 +18,8 @@ After speaking with Michael a bit more - we figured that in the end I wouldn't n
 
 Next I started putting together my anklet using protoboard - 330 ohm resistors and a Gemma Arduino board in order to minimize size. 
 
+I then became stuck because I have to find a way to program my LED's to output light in a 38Khz sequence. 
+
 ### Phase 2
 
 I found a tutorial on [Adafruit](https://learn.adafruit.com/using-an-infrared-library/hardware-needed) going through this receiver and read the following line:  
