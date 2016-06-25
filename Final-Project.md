@@ -22,11 +22,17 @@ I then became stuck because I have to find a way to program my LED's to output l
 
 ### Phase 2
 
+Most of the examples and tutorials I found included using a TV remote - probably because this is a popular use for the IR receiver, but because I wasn't planning on using one - and because I didn't know where else to look I posted a question on the Arduino forum [here](http://forum.arduino.cc/index.php?topic=409003.0). 
+
 I found a tutorial on [Adafruit](https://learn.adafruit.com/using-an-infrared-library/hardware-needed) going through this receiver and read the following line:  
 > It de-modulates the received IR signal and gives you a nice clean square wave of off and on pulses at the voltage level of your power supply. This means it is ideal for feeding[Here](http://forum.arduino.cc/index.php?topic=409003.0) its output directly into the digital input pin of our Arduino.
 
-This makes me think that the receivers will need digital inputs - contrary to my hypothesis above in number 2 above. The implications of this is that I will not have a reading such as "Left Receiver has the highest reading so go left" but it might look something like "left receiver is high, right receiver is high" and this will confuse my code and make it so I cannot decide which way to go. 
+This makes me think that the receivers will need digital inputs - contrary to my hypothesis above in number 2 above. The implications of this is that I will not have a reading such as "Left Receiver has the highest reading so go left" but it might look something like "left receiver is high, right receiver is high" and this will confuse my code and make it so my robot cannot decide which way to go. 
 
 In order to combat this I will have 3 receivers with blinders so they each (in theory) can receive
 
-Most of the examples and tutorials I found included using a TV remote - probably because this is a popular use for the IR receiver, but because I wasn't planning on using one - and because I didn't know where else to look I posted a question on the Arduino forum [here](http://forum.arduino.cc/index.php?topic=409003.0)
+This also means I won't be needing the library as I can simply treat my IR Receivers as digital inputs. This makes my code much less complicated. At least that's what I thought until I read this on the [Adafruit](https://learn.adafruit.com/ir-sensor/using-an-ir-sensor) website: 
+
+> The bad news is that the Arduino's friendly digitalRead() procedure is a tad too slow to reliably read the fast signal as its coming in. Thus we use the hardware pin reading function directly from pin D2, thats what the line "IRpin_PIN & BV(IRpin))" does.
+
+I'm not quite sure what the second sentence means. 
