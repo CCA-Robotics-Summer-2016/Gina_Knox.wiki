@@ -32,6 +32,8 @@ After playing around with it for awhile - I found that a 4 microsecond delay was
 
 ### Phase 2
 
+![](http://i.imgur.com/fjYbVes.jpg)
+
 Most of the examples and tutorials I found included using a TV remote - probably because this is a popular use for the IR receiver, but because I wasn't planning on using one - and because I didn't know where else to look I posted a question on the Arduino forum [here](http://forum.arduino.cc/index.php?topic=409003.0). 
 
 I found a tutorial on [Adafruit](https://learn.adafruit.com/using-an-infrared-library/hardware-needed) going through this receiver and read the following line:  
