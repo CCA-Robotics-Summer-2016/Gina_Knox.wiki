@@ -65,4 +65,16 @@ After adding fresh batteries to the robot - I found that the IR Receiver was res
 
 ### Phase 3
 
-I went through without having made my sensors work yet and wrote some if statements with no declared variables yet to wrap my head around what the hardware would look like. 
+I went through without having made my sensors work yet and wrote some if statements with no declared variables yet to wrap my head around what the hardware would look like. Basically "if receiver1 == L0W - go forward". 
+I then wrote a function called stopMoving which I had all int's from the H-Bridge as LOW -- so as not to move. 
+
+
+### Troubleshooting
+
+1. Michael noticed that the left side of my breadboard was being powered by a 9v and the right side was being powered by arduino (5V) - yet both sides of the board were connected and causing a huge issue. Another issue was that my right hand sensor was connected to the 9V side which was probably bad for the sensor.
+
+2. The motors seemed underpowered so I changed batteries - this didn't work
+
+3. THe left motor is much more underpowered than the right one, it needs a push to go forward - since all the wiring is the same and correct, I want to assume it's a technical failure on the motors part. To test this I switched the left motor over to the right side of the H-Bridge and visa versa. 
+- The result of this experiment was that it is indeed a problem with the H-Bridge, after switching sides, the motor that was underpowered switched to the right side. 
+- I'm concerned that because one side is powered directly with a 9V and the other is not, that the difference is being seen in the motor capabilities.
