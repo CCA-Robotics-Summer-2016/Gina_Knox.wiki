@@ -75,6 +75,8 @@ I then wrote a function called stopMoving which I had all int's from the H-Bridg
 
 2. The motors seemed underpowered so I changed batteries - this didn't work
 
-3. THe left motor is much more underpowered than the right one, it needs a push to go forward - since all the wiring is the same and correct, I want to assume it's a technical failure on the motors part. To test this I switched the left motor over to the right side of the H-Bridge and visa versa. 
-* The result of this experiment was that it is indeed a problem with the H-Bridge, after switching sides, the motor that was underpowered switched to the right side. 
-* I'm concerned that because one side is powered directly with a 9V and the other is not, that the difference is being seen in the motor capabilities.
+3. THe left motor is much more underpowered than the right one, it needs a push to go forward, since all the wiring is the same and correct, I want to assume it's a technical failure on the motors part. To test this I switched the left motor over to the right side of the H-Bridge and visa versa. 
+
+4. The result of this experiment was that it is indeed a problem with the H-Bridge, after switching sides, the motor that was underpowered switched to the right side. 
+
+5. I'm concerned that because one side is powered directly with a 9V and the other is not, that the difference is being seen in the motor capabilities.
