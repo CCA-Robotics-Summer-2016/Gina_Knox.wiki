@@ -16,6 +16,8 @@ After speaking with Michael a bit more - we figured that in the end I wouldn't n
 
 Next I started putting together my anklet using protoboard - 330 ohm resistors and a Gemma Arduino board in order to minimize size. 
 
+![](http://i.imgur.com/CuzYBNo.jpg)
+
 I then became stuck because I have to find a way to program my LED's to output light in a 38Khz sequence. This was a bit more complicated than I anticipated. I read through what seemed like countless tutorials and example code - and everyone seemed to be spitting out confusing mathmatical ways to get the output to be 38Khz - one tutorial even talked you through how to use the IRLib library to program your LED with a remote control. 
 
 None of this was useful to me so I went into arduino - opened the Blink example and started from there - I figured if I made the delay small enough, and included a timer in the loop I could see how fast my LED was blinking. 
