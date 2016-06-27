@@ -23,14 +23,22 @@ I then became stuck because I have to find a way to program my LED's to output l
 None of this was useful to me so I went into arduino - opened the Blink example and started from there - I figured if I made the delay small enough, and included a timer in the loop I could see how fast my LED was blinking. 
 
 `  if (millis() < 1000) {
+
     var ++;
+
   } else {
+
     Serial.println(var); //Test again when done with everything else.
   }`
 
 My timer was simple - and now that it was working all I had to do was play with the delay. I found that not even the smallest delay of 1 millisecond was fast enough, I needed something smaller. I looked at the arduino reference page and found there is a "delayMicroseconds" that could be useful to me. 
 
-After playing around with it for awhile - I found that a 4 microsecond delay was outputting around 38,916Khz which was close enough! There was a small concern though 
+After playing around with it for awhile - I found that a 4 microsecond delay was outputting around 38,916Khz which was close enough! There was a small concern though that because I was using the serial port it was not giving me a 100% accurate reading - so just to double check I pulled out the Oscilloscope, attached it to my soldered protoboard, and measured the wavelengths. 
+
+![](http://i.imgur.com/5aj5I2r.jpg)
+![](http://i.imgur.com/DS52CgO.jpg)
+
+After reading some refresher tutorials on how to operate it - I found that my oscillation was at the right speed - now on to testing it with the IR Receivers.
 
 ### Phase 2
 
@@ -46,6 +54,14 @@ This makes me think that the receivers will need digital pins (HIGH, and LOW out
 In order to combat this I will have 3 receivers with blinders so they each (in theory) can receive
 
 This also means I won't be needing the library as I can simply treat my IR Receivers as digital inputs. This makes my code much less complicated.
+
+Again I opened the Blink example and started from there. Since I knew I was going to get either a HIGH or LOW reading - I wrote a simple code with digitalRead and for arduino to give me a println when it was receiving a HIGH reading. 
+
+When shinning the LED on the reciever - I kept getting nothing in the serial port. This was concerning since I knew I was outputting at the right rate. As a means of checking, I then changed the digitalRead to output when it was receiving a LOW reading. This ended up working! Later while reading an Arduino forum I read that the IR Receivers indeed are triggered at LOW. 
+
+After making this code work I copy and pasted it into my code for the H-Bridge control and wrote an if statement that when the receiver was receiving LOW - go forward. 
+
+After adding fresh batteries to the robot - I found that the IR Receiver was responding well to the LED, quite a bit more sensitively than I expected. This led me to the conclusion that I would only use 1 IR LED instead of the 3. 
 
 ### Phase 3
 
