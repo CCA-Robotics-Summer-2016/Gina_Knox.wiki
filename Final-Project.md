@@ -80,3 +80,5 @@ I then wrote a function called stopMoving which I had all int's from the H-Bridg
 4. The result of this experiment was that it is indeed a problem with the H-Bridge, after switching sides, the motor that was underpowered switched to the right side. 
 
 5. I'm concerned that because one side is powered directly with a 9V and the other is not, that the difference is being seen in the motor capabilities.
+
+6. On the side of the H-Bridge that wasn't working, I switched which line from the motor went to which pin. This seemed to solve the lazy motor issue, unfortunately I'm not sure why. 
