@@ -32,13 +32,20 @@ None of this was useful to me so I went into arduino - opened the Blink example 
   }`
 
 My timer was simple - and now that it was working all I had to do was play with the delay. I found that not even the smallest delay of 1 millisecond was fast enough, I needed something smaller. I looked at the arduino reference page and found there is a "delayMicroseconds" that could be useful to me. 
+>> ADD LINK HERE TO ARDUINO REFERANCE
 
-After playing around with it for awhile - I found that a 4 microsecond delay was outputting around 38,916Khz which was close enough! There was a small concern though that because I was using the serial port it was not giving me a 100% accurate reading - so just to double check I pulled out the Oscilloscope, attached it to my soldered protoboard, and measured the wavelengths. 
+Since I already had the timer setup, I tested running the code with different intervals for the delay, and opened the serial monitor to see what the reading was. By trail and error I found that a 4 microsecond delay was outputting around 38,916Khz which was close enough to my 38,000Khz goal to work! 
+
+I did have a small concern that because I was using the serial monitor it was not giving me a 100% accurate reading (because the serial monitor is slow) - so just to double check I pulled out the Oscilloscope, a machine that reads the oscillations of electrical waves, attached it to my soldered protoboard with IR leds on it, and measured the wavelengths, double checking that they were indeed blinking at 38,000Khz. 
 
 ![](http://i.imgur.com/5aj5I2r.jpg)
 ![](http://i.imgur.com/DS52CgO.jpg)
 
-After reading some refresher tutorials on how to operate it - I found that my oscillation was at the right speed - now on to testing it with the IR Receivers.
+After reading some refresher tutorials on how to operate it - I found that my oscillation was at the right speed
+>>>ADD INFORMATION ON WHERE TO ATTACH THE READERS, AND HOW TO OPERATE THE MACHINE, HOW TO MOVE THE RANGE OF READING AND HOW TO READ IT.
+ - now on to testing it with the IR Receivers.
+
+>> ADD LINKS TO TUTORIALS HERE
 
 ### Phase 2
 
